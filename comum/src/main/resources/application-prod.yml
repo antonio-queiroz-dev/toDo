@@ -1,0 +1,10 @@
+spring:
+  jpa:
+    show-sql: false
+
+# Em produção tudo vem de variáveis de ambiente (ver docker-compose.prod.yml):
+#   SPRING_DATASOURCE_URL, DB_USER, DB_PASS, JWT_SECRET, JWT_EXPIRATION
+logging:
+  level:
+    root: INFO
+    dev.antonioqueiroz: INFO
